@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "文档读取",
+    "description": "通过 read_document 工具读取 Word、PowerPoint、PDF 和 Excel 文档的正文、标题、表格与内嵌图片；旧版 .doc/.ppt/.xls 会先经 LibreOffice 转换。适用于总结、问答或引用文档内容，不会创建或编辑文档。"
+  }
+}

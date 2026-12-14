@@ -1,0 +1,7 @@
+- insert:
+    - id: doc-reader
+      name: '@local/doc-reader-plugin'
+      config:
+        pythonPath: ''
+        popplerBin: ''
+        sofficePath: ''

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Document reader",
+    "description": "Reads text, headings, tables, and embedded images from Word, PowerPoint, PDF, and Excel files through the read_document tool. Legacy .doc/.ppt/.xls files are converted with LibreOffice first. Use it for summarising, answering questions about, or quoting document content; it never creates or edits documents."
+  }
+}
