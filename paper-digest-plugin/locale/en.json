@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Paper digest",
+    "description": "Adds the paper-digest skill: it turns a paper PDF into a Chinese Word reading report organised as background, problem, motivation, method, results, and conclusion, embeds the paper's figures, rebuilds its tables as Word tables, and writes a note for every figure and table. Load paper-digest with the skill tool; it asks for the working directory and the output .docx path before it starts. Needs Python with python-docx and Pillow, poppler, and LibreOffice on the machine. Turning the plugin off removes the skill."
+  }
+}

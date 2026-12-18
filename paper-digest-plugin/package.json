@@ -1,0 +1,29 @@
+{
+  "name": "@local/paper-digest-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Adds the paper-digest skill that turns a paper PDF into a Chinese Word reading report with figures, tables, and per-figure explanations.",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "skill",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

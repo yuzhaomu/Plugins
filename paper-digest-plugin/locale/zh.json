@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "论文精读报告",
+    "description": "内置 paper-digest 技能：把论文 PDF 整理成中文 Word 精读报告——按「背景 / 问题 / 动机 / 方法 / 结果 / 总结」提炼要点，把论文原图裁进正文、表格重排成 Word 表格，并逐图逐表写说明（含读法）；开工前会先向你确认工作目录与输出 docx 路径。用 skill 工具加载 paper-digest 使用，运行依赖 Python（python-docx、Pillow）、poppler 与 LibreOffice。关闭插件即移除该技能。"
+  }
+}

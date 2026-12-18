@@ -1,0 +1,5 @@
+# paper-digest bundle patch: inserts the Host plugin that registers the skill.
+- insert:
+    - id: paper-digest
+      name: '@local/paper-digest-plugin'
+      config: {}
